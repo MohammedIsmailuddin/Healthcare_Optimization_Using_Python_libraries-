@@ -1,4 +1,4 @@
-# HealthPulse: Data-Driven Strategies for Healthcare Optimization
+# HealthPulse: Data-Driven Strategies for Healthcare Optimization Using python and libraries such as pandas, numpy,matplotlib
 
 ## Project Overview
 HealthPulse aims to optimize healthcare strategies using data-driven approaches. This project involves data collection, cleaning, preprocessing, exploratory analysis, and predictive modeling.
